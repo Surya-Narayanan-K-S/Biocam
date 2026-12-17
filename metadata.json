@@ -1,0 +1,6 @@
+{
+  "name": "Verdexa",
+  "description": "Explore Nature. One Snap at a Time. AI-powered botanical species identification, plant health diagnosis, digital herbarium, and BioCam assistant by Eta Helix.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
